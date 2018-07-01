@@ -1,0 +1,1 @@
+`describedAs` - decorator to adding custom failure description
