@@ -1,0 +1,1 @@
+`closeTo` - test floating point values are close to a given value
