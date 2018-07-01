@@ -1,0 +1,1 @@
+`isCompatibleType` - test type
