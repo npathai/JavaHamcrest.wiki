@@ -1,0 +1,1 @@
+lessThan - test `<` ordering
