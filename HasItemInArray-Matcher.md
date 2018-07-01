@@ -1,0 +1,1 @@
+`hasItemInArray` - test an array contains an element
