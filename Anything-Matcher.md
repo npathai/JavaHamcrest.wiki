@@ -1,0 +1,1 @@
+`anything` - always matches, useful if you don't care what the object under test is
