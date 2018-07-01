@@ -1,0 +1,1 @@
+`hasEntry` - test a map contains an entry
