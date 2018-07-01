@@ -1,0 +1,1 @@
+`equalTo` - test object equality using `Object.equals()`
