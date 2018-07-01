@@ -1,0 +1,1 @@
+`hasKey` - test a map contains a key
