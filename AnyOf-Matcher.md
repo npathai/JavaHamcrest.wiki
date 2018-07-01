@@ -1,0 +1,1 @@
+`anyOf` - matches if any matchers match, short circuits (like Java ||)
