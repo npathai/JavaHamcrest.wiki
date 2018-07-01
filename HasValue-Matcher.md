@@ -1,0 +1,1 @@
+hasValue - test a map contains a value
