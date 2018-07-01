@@ -1,0 +1,1 @@
+`hasToString` - test `Object.toString()`
