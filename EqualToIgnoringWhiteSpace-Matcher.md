@@ -1,0 +1,1 @@
+`equalToIgnoringWhiteSpace` - test string equality ignoring differences in runs of whitespace
