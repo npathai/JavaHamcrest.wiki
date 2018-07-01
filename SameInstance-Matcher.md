@@ -1,0 +1,1 @@
+`sameInstance` - test object identity, `==` operator
