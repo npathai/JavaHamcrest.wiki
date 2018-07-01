@@ -1,0 +1,1 @@
+`not` - matches if the wrapped matcher doesn't match and vice versa
