@@ -1,0 +1,1 @@
+`equalToIgnoringCase` - test string equality ignoring case
