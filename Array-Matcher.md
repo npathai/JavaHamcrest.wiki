@@ -1,0 +1,1 @@
+`array` - test an array's elements against an array of matchers
