@@ -1,0 +1,1 @@
+`hasItems` - test a collection contains elements
